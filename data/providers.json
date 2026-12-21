@@ -12964,5 +12964,19 @@
     "env_variable": "ANTI_REFUSAL_API_KEY",
     "openai_compatible": true,
     "notes": "Prepaid Chat Completions for individuals using DeepSeek V4.1 Flash 1214 (Original or Abliterated). A partner processes every Original request and may retain conversations. Model IDs, rates and processing: https://antirefusal.com/models.json"
+  },
+  {
+    "id": 753,
+    "name": "Seele AI",
+    "slug": "seele-ai",
+    "category": "Specialized",
+    "website": "https://www.seeles.ai/",
+    "api_base_url": "https://openapi.seeles.ai",
+    "popular_models": [
+      "Seele02-flash",
+      "Seele02-pro"
+    ],
+    "openai_compatible": false,
+    "notes": "Asynchronous game creation and editing jobs with generated code and assets."
   }
 ]
