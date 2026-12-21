@@ -1,0 +1,13 @@
+{
+  "name": "Seele AI",
+  "slug": "seele-ai",
+  "category": "Specialized",
+  "website": "https://www.seeles.ai/",
+  "api_base_url": "https://openapi.seeles.ai",
+  "openai_compatible": false,
+  "popular_models": [
+    "Seele02-flash",
+    "Seele02-pro"
+  ],
+  "notes": "Asynchronous game creation and editing jobs with generated code and assets."
+}
