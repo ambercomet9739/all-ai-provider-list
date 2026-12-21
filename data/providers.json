@@ -8530,14 +8530,13 @@
     "website": "https://api.linktoagi.com",
     "api_base_url": "https://api.linktoagi.com/v1",
     "popular_models": [
-      "gpt-6.1-sol",
+      "gpt-6.3-astra",
       "claude-sonnet-4-6",
-      "gemini-3.1-pro",
-      "glm-5.3-flash"
+      "gemini-3.8-flash"
     ],
     "env_variable": "LINKAGI_API_KEY",
     "openai_compatible": true,
-    "notes": "AI API gateway with CNY usage billing, public model pricing and per-key usage logs. Docs: https://docs.linktoagi.com/. Model IDs are selected from its public catalog; model and account-group access may vary."
+    "notes": "Independent gateway with CNY usage billing and per-request logs. Not available to users in mainland China. Catalog as of 2026-12-21; model access and protocols vary by group. Docs: https://docs.linktoagi.com/."
   },
   {
     "id": 487,

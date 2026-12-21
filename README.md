@@ -1,8 +1,8 @@
 # All AI providers
 
-**751 providers** · 9,262 model IDs · API URLs, env vars, and model names in one place.
+**751 providers** · 9,302 model IDs · API URLs, env vars, and model names in one place.
 
-Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-20.
+Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-21.
 
 **New:** use this catalog from any AI agent with the [MCP server](#mcp-server): `npx -y all-ai-provider-list-mcp`.
 
@@ -831,7 +831,7 @@ One key, many upstream providers.
 | [Apache APISIX](https://apisix.apache.org) | Self-hosted / enterprise | — | — |
 | [Envoy Agent Router](https://theagentrouter.ai) | Self-hosted / enterprise | — | — |
 | [XHuoAPI](https://xhuoapi.ai) | `https://api.xhuoapi.ai/v1` | deepseek-v4-pro, qwen3.8-max, glm-5.3 | `XHUOAPI_API_KEY` |
-| [LinkAGI](https://api.linktoagi.com) | `https://api.linktoagi.com/v1` | gpt-6.1-sol, claude-sonnet-4-6, gemini-3.1-pro | `LINKAGI_API_KEY` |
+| [LinkAGI](https://api.linktoagi.com) | `https://api.linktoagi.com/v1` | gpt-6.3-astra, claude-sonnet-4-6, gemini-3.8-flash | `LINKAGI_API_KEY` |
 | [BetterToken](https://bettertoken.ai) | `https://bettertoken.ai/v1` | claude-sonnet-4, gpt-5, deepseek-chat | `BETTERTOKEN_API_KEY` |
 | [CloudGPU](https://cloudgpu.app/api?utm_source=all-llm-provider-list&utm_medium=directory&utm_campaign=202611_api_dir) | `https://cloudgpu.app/v1` | deepseek-v4.1-flash, deepseek-v4-flash, deepseek-v4-pro | `CGW_API_KEY` |
 | [AAPI](https://aapi.ai) | `https://aapi.ai/v1` | claude-opus-4-8, claude-haiku-5-5, deepseek-v4-pro | `AAPI_API_KEY` |
