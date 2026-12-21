@@ -10340,6 +10340,10 @@
       "seedream-5.0-pro",
       "seedream-4.0",
       "seedream-5.0-flash"
+    ],
+    "antirefusal": [
+      "deepseek-v4.1-flash-uncensored",
+      "deepseek-v4.1-flash-1214"
     ]
   }
 }

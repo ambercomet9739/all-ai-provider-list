@@ -1,6 +1,6 @@
 # All AI providers
 
-**751 providers** · 9,302 model IDs · API URLs, env vars, and model names in one place.
+**752 providers** · 9,304 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-21.
 
@@ -418,10 +418,10 @@ print(client.chat.completions.create(
 | [Image and video](#image-and-video) | 41 |
 | [Cloud agents](#cloud-agents) | 3 |
 | [Embeddings](#embeddings) | 6 |
-| [Specialized](#specialized) | 31 |
+| [Specialized](#specialized) | 32 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **751** |
+| **Total** | **752** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -1189,6 +1189,7 @@ Task-specific APIs that do not fit the groups above.
 | [Vispark](https://lab.vispark.in) | `https://api.lab.vispark.in/v1` | vispark/vision-large, vispark/vision-medium, vispark/vision-small | `VISPARK_LAB_API_KEY` |
 | [Xpersona](https://xpersona.co) | `https://www.xpersona.co/v1` | xpersona-frieren-coder, gpt-5.4-mini, gpt-5.5 | `XPERSONA_API_KEY` |
 | [Zeldoc](https://zeldoc.ai) | `https://api.zeldoc.ai/v1` | zdev | `ZELDOC_API_KEY` |
+| [Anti-Refusal](https://antirefusal.com/en/) | `https://api.antirefusal.com/v1` | deepseek-v4.1-flash-uncensored, deepseek-v4.1-flash-1214 | `ANTI_REFUSAL_API_KEY` |
 
 ## Local and self-hosted
 
