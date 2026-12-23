@@ -1,8 +1,8 @@
 # All AI providers
 
-**754 providers** · 9,307 model IDs · API URLs, env vars, and model names in one place.
+**755 providers** · 9,311 model IDs · API URLs, env vars, and model names in one place.
 
-Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-21.
+Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-23.
 
 **New:** use this catalog from any AI agent with the [MCP server](#mcp-server): `npx -y all-ai-provider-list-mcp`.
 
@@ -409,7 +409,7 @@ print(client.chat.completions.create(
 | [Frontier labs](#frontier-labs) | 82 |
 | [Inference platforms](#inference-platforms) | 108 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
-| [Gateways and routers](#gateways-and-routers) | 230 |
+| [Gateways and routers](#gateways-and-routers) | 231 |
 | [Aggregators](#aggregators) | 33 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 33 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **754** |
+| **Total** | **755** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -933,6 +933,7 @@ One key, many upstream providers.
 | [NodeHelix](https://nodehelix.io) | `https://nodehelix.io/api/v1` | deepseek-v4.1-flash, deepseek-v4-pro, seedance-2.5 | — |
 | [Outrun AI](https://outrun.to) | `https://api.outrun.to/v1` | gpt-6-astra, claude-sonnet-5, gemini-3.8-flash | `OUTRUN_API_KEY` |
 | [伍六七API](https://vooqi.xyz/) | `https://vooqi.xyz/v1` | gpt-image-2 | — |
+| [Hopscotch](https://hopscotchlabs.ai) | `https://api.hopscotchlabs.ai/v1` | z-ai/glm-5.3, google-aistudio/gemini-4-neon, moonshot-kimi/kimi-k3.1-pro | `HOPSCOTCH_API_KEY` |
 
 ## Aggregators
 
