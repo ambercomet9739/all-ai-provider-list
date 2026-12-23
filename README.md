@@ -1,6 +1,6 @@
 # All AI providers
 
-**755 providers** · 9,311 model IDs · API URLs, env vars, and model names in one place.
+**756 providers** · 9,332 model IDs · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-23.
 
@@ -409,7 +409,7 @@ print(client.chat.completions.create(
 | [Frontier labs](#frontier-labs) | 82 |
 | [Inference platforms](#inference-platforms) | 108 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
-| [Gateways and routers](#gateways-and-routers) | 231 |
+| [Gateways and routers](#gateways-and-routers) | 232 |
 | [Aggregators](#aggregators) | 33 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 33 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **755** |
+| **Total** | **756** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -845,7 +845,7 @@ One key, many upstream providers.
 | [above.dev](https://above.dev) | `https://api.above.dev/v1` | qwen3.8-max, deepseek-v4-flash, deepseek-v4.1-flash | `ABOVE_API_KEY` |
 | [Adzuki AI](https://adzukiai.com) | `https://adzukiai.com/v1` | qwen3.8-max, mimo-v2.5-pro, doubao-seed-2.1-pro | `ADZUKI_API_KEY` |
 | [AI-ROUTER](https://ai-router.dev) | `https://api.ai-router.dev/v1` | gpt-5.5, gpt-5.6-sol, gpt-5.6-luna | `AI_ROUTER_API_KEY` |
-| [AIGROW](https://aigrow.gg) | `https://aigrow.gg/v1` | claude-sonnet-5.5, claude-opus-5.5, grok-4.7 | `AIGROW_API_KEY` |
+| [AIGROW](https://aigrow.gg) | `https://aigrow.gg/v1` | gemini-helium, gpt-6.2-sol, grok-4.7 | `AIGROW_API_KEY` |
 | [ainetcafe](https://ainetcafe.com) | `https://microquickjs.com/v1` | Kimi-K3 | `AINETCAFE_API_KEY` |
 | [AI Stupid Level](https://aistupidlevel.info) | `https://aistupidlevel.info/v1` | auto-fastest-quality, auto-coding, auto-value-coding | `AISTUPIDLEVEL_API_KEY` |
 | [Aixy](https://aixy-gateway.com) | `https://api.aixy-gateway.com/v1` | openai/gpt-6-luna, openai/gpt-6-astra, openai/gpt-6.1-sol | `AIXY_API_KEY` |
@@ -934,6 +934,7 @@ One key, many upstream providers.
 | [Outrun AI](https://outrun.to) | `https://api.outrun.to/v1` | gpt-6-astra, claude-sonnet-5, gemini-3.8-flash | `OUTRUN_API_KEY` |
 | [伍六七API](https://vooqi.xyz/) | `https://vooqi.xyz/v1` | gpt-image-2 | — |
 | [Hopscotch](https://hopscotchlabs.ai) | `https://api.hopscotchlabs.ai/v1` | z-ai/glm-5.3, google-aistudio/gemini-4-neon, moonshot-kimi/kimi-k3.1-pro | `HOPSCOTCH_API_KEY` |
+| [Code By AI](https://codebyai.net) | `https://www.codebyai.net/api/agent/v1` | claude-sonnet-5, gpt-6.1-terra, gemini-3.8-flash | — |
 
 ## Aggregators
 

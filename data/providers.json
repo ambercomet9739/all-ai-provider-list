@@ -9027,14 +9027,14 @@
     "website": "https://aigrow.gg",
     "api_base_url": "https://aigrow.gg/v1",
     "popular_models": [
-      "claude-sonnet-5.5",
-      "claude-opus-5.5",
+      "gemini-helium",
+      "gpt-6.2-sol",
       "grok-4.7",
-      "gpt-6-astra"
+      "claude-sonnet-5.5"
     ],
     "env_variable": "AIGROW_API_KEY",
     "openai_compatible": true,
-    "notes": "OpenAI-compatible API gateway / reseller routing to many upstream models. Docs: https://aigrow.gg/ai-api/guide"
+    "notes": "Independent reseller with prepaid credit: OpenAI Chat Completions for language models, plus Anthropic Messages at https://aigrow.gg for Claude. Live list: https://aigrow.gg/v1/models. Docs: https://aigrow.gg/ai-api/guide"
   },
   {
     "id": 513,
@@ -13011,5 +13011,24 @@
     "env_variable": "HOPSCOTCH_API_KEY",
     "openai_compatible": true,
     "notes": "OpenAI-compatible LLM router with 500+ models at provider rate-card prices. Model ids are pinned as provider/model (for example z-ai/glm-5.3); GET https://api.hopscotchlabs.ai/v1/models lists them with a key. Docs: https://docs.hopscotchlabs.ai/integrations/overview."
+  },
+  {
+    "id": 756,
+    "name": "Code By AI",
+    "slug": "codebyai",
+    "aliases": [
+      "Code By AI",
+      "codebyai.net"
+    ],
+    "category": "Gateway",
+    "website": "https://codebyai.net",
+    "api_base_url": "https://www.codebyai.net/api/agent/v1",
+    "popular_models": [
+      "claude-sonnet-5",
+      "gpt-6.1-terra",
+      "gemini-3.8-flash"
+    ],
+    "openai_compatible": true,
+    "notes": "Third-party prepaid multi-model API gateway: 74 text models (75 API IDs) across 14 families plus 23 image models, used with 12 coding agents and IDEs. Four wire protocols: Anthropic Messages, OpenAI Responses, OpenAI Chat Completions, Gemini generateContent. USD prepaid balance, $5 minimum top-up, no subscription. Facts: https://codebyai.net/facts"
   }
 ]
